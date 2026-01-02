@@ -1,0 +1,7 @@
+{
+  "name": "QR Attendance Pro",
+  "description": "A high-security attendance management system featuring dynamic QR code generation for professors and a mobile-first scanning interface for students, including real-time reports and AI insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
